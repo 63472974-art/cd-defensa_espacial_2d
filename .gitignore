@@ -1,19 +1,13 @@
-# Entorno virtual de Python.
+# Entorno virtual.
 entorno/
 .venv/
-
 # Archivos temporales de Python.
 __pycache__/
 *.pyc
-*.pyo
-
-# Archivos de configuración local.
-.vscode/
-
-# Archivos generados por compilación.
+# Ranking local de cada computadora.
+ranking.json
+# Archivos de compilación.
 build/
 dist/
-
-# Archivos temporales del sistema.
-.DS_Store
-Thumbs.db
+# Archivos temporales de publicación web.
+web-cache/

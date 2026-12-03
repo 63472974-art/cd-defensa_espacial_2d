@@ -1,87 +1,52 @@
-# Defensa Espacial 2D
+# STELLAR ASSAULT
+Videojuego arcade 2D de supervivencia galáctica,
+desarrollado con Python y pygame-ce.
 
-Videojuego desarrollado con Python y pygame-ce.
-
-## Sesión 1: Prototipo inicial
-
-Funcionalidades implementadas:
-
-- Ventana y escenario espacial.
-- Movimiento de la nave.
-- Disparos.
-- Generación de meteoritos.
-- Detección de colisiones.
-- Puntuación e impactos.
-
-## Requisitos
-
-- Python compatible con las dependencias.
-- pygame-ce.
+## Características
+- Ventana vertical de 540 × 720 píxeles.
+- Cinco niveles iniciales.
+- Supervivencia desde la oleada 6.
+- Meteoritos y naves enemigas.
+- Enemigos con seguimiento y separación.
+- Disparos dirigidos.
+- Tres vidas.
+- Efectos gráficos y sonidos.
+- Menú principal.
+- Registro del nombre del jugador.
+- Pausa y reanudación.
+- Ranking local TOP 10.
 
 ## Instalación
-
-Crear y activar un entorno virtual.
-
+Crear un entorno virtual:
+    python -m venv entorno
+Activarlo:
+    .\entorno\Scripts\Activate.ps1
 Instalar dependencias:
-
     python -m pip install -r requirements.txt
 
-## Ejecución
+## Generación de recursos
+    python generar_recursos.py
+    python generar_sonidos.py
 
+## Ejecución
     python main.py
 
 ## Controles
+- A/D o flechas: movimiento.
+- ESPACIO: disparar.
+- ESC: pausar o reanudar.
+- Ratón: seleccionar botones.
 
-- A/D o flechas: mover la nave.
-- Espacio: disparar.
-- ESC: salir.
+## Ranking
+Las diez mejores puntuaciones se guardan
+en ranking.json.
+El ranking registra el nombre, los puntos
+y la mayor oleada alcanzada.
 
-## Próximas funcionalidades
+## Pruebas
+    python -m unittest discover -s tests -v
 
-- Cinco niveles.
-- Enemigos y dificultad progresiva.
-- Vidas y Game Over.
-- Menú e ingreso del nombre del jugador.
-- Ranking TOP 10.
-- Publicación web y API de puntuaciones.
-## Sesión 2: Niveles y mejoras gráficas
-
-Se implementaron las siguientes funcionalidades:
-
-- Cinco niveles de dificultad progresiva.
-- Sprites PNG para la nave, meteoritos y enemigos.
-- Animación de rotación de meteoritos.
-- Naves enemigas con disparos.
-- Enemigos resistentes.
-- Sistema de tres vidas.
-- Invulnerabilidad temporal.
-- Explosiones animadas.
-- Puntuación acumulativa.
-- Bonificaciones por nivel.
-- Pantallas de victoria y derrota.
-- Reinicio de partida.
-
-## Recursos gráficos
-
-Los recursos están ubicados en:
-
-assets/imagenes/
-
-Se pueden volver a generar con:
-
-    python generar_recursos.py
-
-## Controles
-
-- A/D o flechas: mover la nave.
-- ESPACIO: disparar o avanzar de nivel.
-- R: reiniciar después de ganar o perder.
-- ESC: cerrar el juego.
-
-## Próxima sesión
-
-- Menú principal.
-- Ingreso del nombre del jugador.
-- Pausa y reanudación.
-- Ranking TOP 10.
-- Mejoras finales de interfaz y sonido.
+## Publicación
+La futura versión web utilizará Pygbag.
+El ranking compartido será gestionado mediante
+una API del docente, independiente del JSON local.
